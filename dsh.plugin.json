@@ -1,0 +1,11 @@
+{
+  "name": "dsh-film-audit",
+  "description": "审片官 — film QC for DeepSeek Harness: measure AI-generated videos with ffprobe/ffmpeg (duration, resolution, fps, cuts, letterbox, brightness curve, subtitle band, audio) and get a PASS/WARN/FAIL verdict against a spec.",
+  "version": "0.1.0",
+  "entry": {
+    "name": "dsh-film-audit",
+    "inject": [
+      "tools"
+    ]
+  }
+}

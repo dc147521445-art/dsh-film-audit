@@ -1,0 +1,62 @@
+{
+  "name": "dsh-film-audit",
+  "version": "0.1.0",
+  "description": "审片官 — film QC for DeepSeek Harness: measure AI-generated videos with ffprobe/ffmpeg (duration, resolution, fps, cuts, letterbox, brightness curve, subtitle band, audio) and get a PASS/WARN/FAIL verdict against a spec.",
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "deepseek-harness",
+    "video",
+    "film-audit",
+    "video-audit",
+    "quality-check",
+    "ffmpeg",
+    "ffprobe",
+    "scene-detection",
+    "letterbox",
+    "brightness",
+    "subtitle",
+    "审片"
+  ],
+  "license": "MIT",
+  "author": "dsh-film-audit contributors",
+  "type": "module",
+  "main": "./src/index.js",
+  "exports": {
+    ".": "./src/index.js",
+    "./tool-spec": "./src/tool-spec.js",
+    "./measure": "./src/measure/index.js",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "src",
+    "cordis.patch.yml",
+    "dsh.plugin.json",
+    "README.md",
+    "README.en.md",
+    "CHANGELOG.md",
+    "LICENSE",
+    "docs",
+    "assets"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "test": "node --test",
+    "prepublishOnly": "npm test"
+  },
+  "peerDependencies": {
+    "@deepseek-ai/dsh-tools": ">=0.1.0"
+  },
+  "peerDependenciesMeta": {
+    "@deepseek-ai/dsh-tools": {
+      "optional": true
+    }
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  }
+}

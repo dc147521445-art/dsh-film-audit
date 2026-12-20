@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<style>
+  html,body{margin:0;padding:0;background:transparent;}
+  svg{display:block;}
+</style>
+</head>
+<body>
+<svg width="512" height="512" viewBox="0 0 512 512" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <!-- 胶片格两侧齿孔：镂空（透明） -->
+    <mask id="perfMask">
+      <rect x="0" y="0" width="512" height="512" fill="#fff"/>
+      <g fill="#000">
+        <rect x="88"  y="133" width="25" height="39" rx="8"/>
+        <rect x="88"  y="237" width="25" height="39" rx="8"/>
+        <rect x="88"  y="341" width="25" height="39" rx="8"/>
+        <rect x="399" y="133" width="25" height="39" rx="8"/>
+        <rect x="399" y="237" width="25" height="39" rx="8"/>
+        <rect x="399" y="341" width="25" height="39" rx="8"/>
+      </g>
+    </mask>
+  </defs>
+
+  <!-- 外框：深墨蓝胶片格 -->
+  <rect x="63" y="63" width="386" height="386" rx="50" fill="#0B1F3A" mask="url(#perfMask)"/>
+
+  <!-- 放大镜手柄（起点被镜片盖住） -->
+  <line x1="254" y1="254" x2="378" y2="378" stroke="#2F6BFF" stroke-width="30" stroke-linecap="round"/>
+
+  <!-- 镜片：亮蓝实心圆 -->
+  <circle cx="244" cy="244" r="99" fill="#2F6BFF"/>
+
+  <!-- 对勾 -->
+  <polyline points="195,244 230,280 294,207" fill="none" stroke="#FFFFFF" stroke-width="23"
+            stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
+</body>
+</html>

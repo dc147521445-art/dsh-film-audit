@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<style>
+  *{margin:0;padding:0;box-sizing:border-box;}
+  html,body{width:1200px;height:630px;overflow:hidden;}
+  body{
+    position:relative;background:#0B1F3A;
+    font-family:"Noto Sans CJK SC","Noto Sans SC",sans-serif;color:#fff;
+  }
+  .bg{
+    position:absolute;inset:0;
+    background:
+      radial-gradient(760px 580px at 84% 20%, rgba(47,107,255,.32), rgba(47,107,255,0) 62%),
+      radial-gradient(900px 700px at 6% 104%, rgba(47,107,255,.13), rgba(47,107,255,0) 60%),
+      linear-gradient(160deg,#0D2444 0%,#0B1F3A 46%,#081729 100%);
+  }
+  .grid{
+    position:absolute;inset:0;
+    background-image:
+      linear-gradient(to right, rgba(255,255,255,.045) 1px, transparent 1px),
+      linear-gradient(to bottom, rgba(255,255,255,.045) 1px, transparent 1px);
+    background-size:60px 60px;background-position:-1px -1px;
+    -webkit-mask-image:radial-gradient(1040px 660px at 30% 38%, #000 30%, rgba(0,0,0,.22) 100%);
+    mask-image:radial-gradient(1040px 660px at 30% 38%, #000 30%, rgba(0,0,0,.22) 100%);
+  }
+  .ring{position:absolute;right:-160px;top:66px;}
+  .perf{position:absolute;left:0;bottom:0;}
+  .wrap{position:absolute;left:84px;top:0;width:1032px;height:630px;}
+  .lockup{display:flex;align-items:flex-start;gap:34px;margin-top:140px;}
+  .mark{width:152px;height:152px;flex:0 0 152px;margin-top:-2px;}
+  .title{font-size:148px;font-weight:700;line-height:1;letter-spacing:.02em;color:#fff;}
+  .sub{
+    font-family:"Noto Sans Mono CJK SC","DejaVu Sans Mono",monospace;
+    font-size:42px;font-weight:700;line-height:1;letter-spacing:.02em;
+    color:#7FA6FF;margin-top:22px;
+  }
+  .rule{height:1px;background:rgba(255,255,255,.16);margin-top:68px;}
+  .tag{display:flex;align-items:center;gap:16px;margin-top:36px;}
+  .bar{width:5px;height:32px;background:#2F6BFF;border-radius:2px;}
+  .tag span{font-size:31px;font-weight:400;letter-spacing:.06em;color:rgba(255,255,255,.72);}
+</style>
+</head>
+<body>
+  <div class="bg"></div>
+  <div class="grid"></div>
+
+  <svg class="ring" width="560" height="560" viewBox="0 0 560 560">
+    <circle cx="280" cy="280" r="258" fill="none" stroke="rgba(47,107,255,.30)" stroke-width="2"/>
+    <circle cx="280" cy="280" r="186" fill="none" stroke="rgba(255,255,255,.10)" stroke-width="1"/>
+  </svg>
+
+  <svg class="perf" width="1200" height="34" viewBox="0 0 1200 34">
+    <defs>
+      <pattern id="perf" width="60" height="34" patternUnits="userSpaceOnUse">
+        <rect x="17" y="7" width="26" height="20" rx="6" fill="rgba(255,255,255,.07)"/>
+      </pattern>
+    </defs>
+    <rect x="0" y="0" width="1200" height="34" fill="url(#perf)"/>
+  </svg>
+
+  <div class="wrap">
+    <div class="lockup">
+      <!-- 封面版 logo：胶片格用白色，在深底上可读 -->
+      <svg class="mark" viewBox="0 0 512 512">
+        <defs>
+          <mask id="perfMaskC">
+            <rect width="512" height="512" fill="#fff"/>
+            <g fill="#000">
+              <rect x="88"  y="133" width="25" height="39" rx="8"/>
+              <rect x="88"  y="237" width="25" height="39" rx="8"/>
+              <rect x="88"  y="341" width="25" height="39" rx="8"/>
+              <rect x="399" y="133" width="25" height="39" rx="8"/>
+              <rect x="399" y="237" width="25" height="39" rx="8"/>
+              <rect x="399" y="341" width="25" height="39" rx="8"/>
+            </g>
+          </mask>
+        </defs>
+        <rect x="63" y="63" width="386" height="386" rx="50" fill="#FFFFFF" mask="url(#perfMaskC)"/>
+        <line x1="254" y1="254" x2="378" y2="378" stroke="#2F6BFF" stroke-width="30" stroke-linecap="round"/>
+        <circle cx="244" cy="244" r="99" fill="#2F6BFF"/>
+        <polyline points="195,244 230,280 294,207" fill="none" stroke="#FFFFFF" stroke-width="23"
+                  stroke-linecap="round" stroke-linejoin="round"/>
+      </svg>
+      <div>
+        <div class="title">审片官</div>
+        <div class="sub">dsh-film-audit</div>
+      </div>
+    </div>
+
+    <div class="rule"></div>
+    <div class="tag"><div class="bar"></div><span>AI 生成视频的体检工具 · DSH 插件</span></div>
+  </div>
+</body>
+</html>
