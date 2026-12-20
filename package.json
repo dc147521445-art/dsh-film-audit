@@ -58,5 +58,13 @@
     "bundle": {
       "patch": "./cordis.patch.yml"
     }
+  },
+  "homepage": "https://github.com/dc147521445-art/dsh-film-audit#readme",
+  "bugs": {
+    "url": "https://github.com/dc147521445-art/dsh-film-audit/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/dc147521445-art/dsh-film-audit.git"
   }
 }
